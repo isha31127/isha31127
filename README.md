@@ -4,11 +4,7 @@
 
 
 
-# Academic Badges
 
-<img src="https://img.shields.io/badge/MCA-AI%20%26%20ML-7C3AED?style=for-the-badge&logo=academia&logoColor=white"/>
-<img src="https://img.shields.io/badge/BCA-CGPA%209.61-6366F1?style=for-the-badge&logo=bookstack&logoColor=white"/>
-<img src="https://img.shields.io/badge/HackerRank-Software%20Engineer-A855F7?style=for-the-badge&logo=hackerrank&logoColor=white"/>
 
 # About Section
 
